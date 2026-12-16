@@ -2,6 +2,10 @@
   "name": "@selldone/sdk-community",
   "version": "1.9.0",
   "private": false,
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "type": "module",
   "author": "Mehrdad Pajuhaan <mehrdad@selldone.com> (https://selldone.com)",
   "description": "SDK for open-source community builder. You can build a custom white-label community from scratch using the serverless Selldone business OS solution.",
